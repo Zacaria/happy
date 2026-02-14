@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-language="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bayane | بَيَان</title>
+    <meta
+      name="description"
+      content="Annonce de naissance de Bayane (بَيَان) - une narration poétique en arabe et en français."
+    />
+    <meta property="og:title" content="Bayane | بَيَان" />
+    <meta
+      property="og:description"
+      content="Par la grâce de Dieu, nous avons accueilli notre fille Bayane."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/og-image.svg" />
+    <meta name="theme-color" content="#f8efe8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="scene" aria-hidden="true">
+      <div class="parallax layer glow-one" data-depth="0.04"></div>
+      <div class="parallax layer glow-two" data-depth="0.08"></div>
+      <div class="parallax layer floral-texture" data-depth="0.12"></div>
+      <div id="particle-field"></div>
+    </div>
+
+    <header class="controls">
+      <button id="lang-toggle" type="button" class="control-btn">FR</button>
+      <button id="music-toggle" type="button" class="control-btn">
+        Music Off
+      </button>
+      <button id="sync-toggle" type="button" class="control-btn">Sync Off</button>
+    </header>
+
+    <audio id="ambient-audio" loop preload="none">
+      <source src="/assets/audio/ambient.mp3" type="audio/mpeg" />
+    </audio>
+
+    <main id="story">
+      <section id="intro" class="story-section" data-section="intro">
+        <div class="section-inner reveal">
+          <p data-lang="ar">
+            الحمد لله الذي بنعمته تتمّ الصالحات،<br />
+            وبفضله تمتلئ القلوب رحمةً ونورًا.<br />
+            رزقنا الله هديةً صغيرة،<br />
+            جاءت تحمل معها السكينة والبِشرى.
+          </p>
+          <p data-lang="fr">
+            Louange à Dieu par qui les bienfaits s’accomplissent,<br />
+            Par Sa grâce les cœurs se remplissent de lumière et de miséricorde.<br />
+            Il nous a accordé un précieux cadeau,<br />
+            Une petite âme venue avec paix et douceur.
+          </p>
+        </div>
+      </section>
+
+      <section id="dua" class="story-section" data-section="dua">
+        <div class="section-inner reveal">
+          <p data-lang="ar">
+            نسأل الله أن يجعلها قُرّة عينٍ لنا،<br />
+            وأن يُنبتها نباتًا حسنًا،<br />
+            وأن يرزقها الحكمة والوضوح في القول والعمل،<br />
+            وأن يجعل حياتها نورًا لمن حولها.
+          </p>
+          <p data-lang="fr">
+            Nous demandons à Dieu d’en faire une source de joie pour nos yeux,<br />
+            Qu’Il la fasse grandir d’une belle croissance,<br />
+            Qu’Il lui accorde sagesse et clarté dans ses paroles et ses actes,<br />
+            Et que sa vie soit une lumière pour ceux qui l’entourent.
+          </p>
+        </div>
+      </section>
+
+      <section id="meaning" class="story-section" data-section="meaning">
+        <div class="section-inner reveal">
+          <p data-lang="ar">
+            اخترنا لها اسمًا يحمل معنى الصفاء والوضوح.<br />
+            اسمٌ يدلّ على الحقيقة حين تظهر،<br />
+            وعلى الفصاحة في التعبير،<br />
+            وعلى النور الذي يُبدّد الغموض.<br /><br />
+            يحمل في طيّاته معنى النور والوضوح،<br />
+            حين تتجلّى الحقيقة بلا غموض.
+          </p>
+          <p data-lang="fr">
+            Nous avons choisi pour elle un prénom porteur de clarté et de lumière.<br />
+            Un nom qui évoque la vérité lorsqu’elle se manifeste,<br />
+            L’éloquence dans l’expression,<br />
+            Et la lumière qui dissipe l’obscurité.<br /><br />
+            Il porte en lui la lumière de la compréhension<br />
+            lorsque la vérité se manifeste sans voile.
+          </p>
+        </div>
+      </section>
+
+      <section id="reveal" class="story-section reveal-stage" data-section="reveal">
+        <div class="section-inner reveal">
+          <p data-lang="ar" class="name-intro">
+            بفضل الله ومنّته<br />
+            رُزقنا بابنتنا…
+          </p>
+          <p data-lang="fr" class="name-intro">
+            Par la grâce de Dieu,<br />
+            Nous avons accueilli notre fille…
+          </p>
+          <h1 data-lang="ar" class="name glow">بَيَان</h1>
+          <h1 data-lang="fr" class="name glow">BAYANE</h1>
+        </div>
+      </section>
+
+      <section id="verses" class="story-section verses" data-section="verses">
+        <div class="section-inner reveal">
+          <div data-lang="ar">
+            <p class="line-tight">قال تعالى:</p>
+            <p class="verse">"عَلَّمَهُ الْبَيَانَ"</p>
+            <p class="verse-ref">[الرحمن: ٤]</p>
+            <p class="verse">"هَٰذَا بَيَانٌ لِلنَّاسِ وَهُدًى وَمَوْعِظَةٌ لِّلْمُتَّقِينَ"</p>
+            <p class="verse-ref">[آل عمران: ١٣٨]</p>
+            <p class="verse">"ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ"</p>
+            <p class="verse-ref">[القيامة: ١٩]</p>
+          </div>
+          <div data-lang="fr">
+            <p class="verse">« Il lui a enseigné l’expression claire. »</p>
+            <p class="verse-ref">(Sourate Ar-Rahman, 55:4)</p>
+            <p class="verse">
+              « Ceci est un exposé clair pour les gens, une guidée et une exhortation pour
+              les pieux. »
+            </p>
+            <p class="verse-ref">(Sourate Al-Imran, 3:138)</p>
+            <p class="verse">
+              « Ensuite, c’est à Nous qu’il appartient d’en exposer le sens. »
+            </p>
+            <p class="verse-ref">(Sourate Al-Qiyamah, 75:19)</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

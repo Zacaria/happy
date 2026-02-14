@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "notes": "Update this file whenever narration text/timing changes to keep audio-sync accurate.",
+  "tracks": {
+    "ar": [
+      {
+        "time": "00:00",
+        "section": "intro",
+        "text": "الحمد لله الذي بنعمته تتمّ الصالحات، وبفضله تمتلئ القلوب رحمةً ونورًا. رزقنا الله هديةً صغيرة، جاءت تحمل معها السكينة والبِشرى."
+      },
+      {
+        "time": "00:14",
+        "section": "dua",
+        "text": "نسأل الله أن يجعلها قُرّة عينٍ لنا، وأن يُنبتها نباتًا حسنًا، وأن يرزقها الحكمة والوضوح في القول والعمل، وأن يجعل حياتها نورًا لمن حولها."
+      },
+      {
+        "time": "00:31",
+        "section": "meaning",
+        "text": "اخترنا لها اسمًا يحمل معنى الصفاء والوضوح. اسمٌ يدلّ على الحقيقة حين تظهر، وعلى الفصاحة في التعبير، وعلى النور الذي يُبدّد الغموض. يحمل في طيّاته معنى النور والوضوح، حين تتجلّى الحقيقة بلا غموض."
+      },
+      {
+        "time": "00:52",
+        "section": "reveal",
+        "text": "بفضل الله ومنّته... بَيَان"
+      },
+      {
+        "time": "01:05",
+        "section": "verses",
+        "text": "قال تعالى: عَلَّمَهُ الْبَيَانَ [الرحمن: ٤] هَٰذَا بَيَانٌ لِلنَّاسِ وَهُدًى وَمَوْعِظَةٌ لِّلْمُتَّقِينَ [آل عمران: ١٣٨] ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ [القيامة: ١٩]"
+      }
+    ],
+    "fr": [
+      {
+        "time": "00:00",
+        "section": "intro",
+        "text": "Louange à Dieu par qui les bienfaits s’accomplissent, Par Sa grâce les cœurs se remplissent de lumière et de miséricorde. Il nous a accordé un précieux cadeau, Une petite âme venue avec paix et douceur."
+      },
+      {
+        "time": "00:14",
+        "section": "dua",
+        "text": "Nous demandons à Dieu d’en faire une source de joie pour nos yeux, Qu’Il la fasse grandir d’une belle croissance, Qu’Il lui accorde sagesse et clarté dans ses paroles et ses actes, Et que sa vie soit une lumière pour ceux qui l’entourent."
+      },
+      {
+        "time": "00:31",
+        "section": "meaning",
+        "text": "Nous avons choisi pour elle un prénom porteur de clarté et de lumière. Un nom qui évoque la vérité lorsqu’elle se manifeste, L’éloquence dans l’expression, Et la lumière qui dissipe l’obscurité. Il porte en lui la lumière de la compréhension lorsque la vérité se manifeste sans voile."
+      },
+      {
+        "time": "00:52",
+        "section": "reveal",
+        "text": "Par la grâce de Dieu... BAYANE"
+      },
+      {
+        "time": "01:05",
+        "section": "verses",
+        "text": "« Il lui a enseigné l’expression claire. » (Sourate Ar-Rahman, 55:4) « Ceci est un exposé clair pour les gens, une guidée et une exhortation pour les pieux. » (Sourate Al-Imran, 3:138) « Ensuite, c’est à Nous qu’il appartient d’en exposer le sens. » (Sourate Al-Qiyamah, 75:19)"
+      }
+    ]
+  }
+}
