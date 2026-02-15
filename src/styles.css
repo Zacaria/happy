@@ -306,6 +306,11 @@ body {
   --panel-tint-b: rgba(232, 221, 246, 0.3);
 }
 
+#closing .section-inner {
+  --panel-tint-a: rgba(255, 251, 240, 0.8);
+  --panel-tint-b: rgba(240, 227, 248, 0.3);
+}
+
 .section-inner p,
 .section-inner h1 {
   margin: 0;

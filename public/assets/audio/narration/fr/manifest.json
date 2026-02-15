@@ -4,42 +4,55 @@
   "voice": "onyx",
   "format": "mp3",
   "instructions": "Tone must be deeply emotional, soft, spiritual, warm, refined, calm, and contemplative. Target audience is family and close relatives. Delivery pace should be slow with natural breathing and meaningful pauses, around 125 to 135 words per minute. Voice should be warm and gentle male. For Arabic passages, use a neutral Modern Standard Arabic accent. Keep tone tender, sincere, luminous, and intimate, as if speaking directly from the heart to loved ones. Use expressive phrasing, soft vocal warmth, gentle emotional quivers, and compassionate breath-supported pauses. Add a respectful pause after Quran verses and a longer reflective pause before the final name reveal. Build emotional intensity gradually across the narration, with the strongest emotional lift at the final reveal. Avoid news-style delivery, commercial voice tone, excessive vibrato, and overly theatrical delivery.",
-  "generatedAt": "2026-02-15T10:12:34.094Z",
+  "generatedAt": "2026-02-15T12:33:58.527Z",
   "files": [
     {
       "index": 1,
       "section": "intro",
       "time": "00:00",
       "file": "public/assets/audio/narration/fr/01-intro.mp3",
-      "textLength": 269
+      "textLength": 269,
+      "seconds": 0
     },
     {
       "index": 2,
       "section": "dua",
-      "time": "00:14",
+      "time": "00:19",
       "file": "public/assets/audio/narration/fr/02-dua.mp3",
-      "textLength": 238
+      "textLength": 238,
+      "seconds": 19.32
     },
     {
       "index": 3,
       "section": "meaning",
-      "time": "00:31",
+      "time": "00:36",
       "file": "public/assets/audio/narration/fr/03-meaning.mp3",
-      "textLength": 284
+      "textLength": 284,
+      "seconds": 36.336
     },
     {
       "index": 4,
       "section": "reveal",
-      "time": "00:52",
+      "time": "00:57",
       "file": "public/assets/audio/narration/fr/04-reveal.mp3",
-      "textLength": 30
+      "textLength": 62,
+      "seconds": 57.84
     },
     {
       "index": 5,
       "section": "verses",
-      "time": "01:05",
+      "time": "01:04",
       "file": "public/assets/audio/narration/fr/05-verses.mp3",
-      "textLength": 277
+      "textLength": 396,
+      "seconds": 64.152
+    },
+    {
+      "index": 6,
+      "section": "closing",
+      "time": "01:31",
+      "file": "public/assets/audio/narration/fr/06-closing.mp3",
+      "textLength": 161,
+      "seconds": 91.752
     }
   ]
 }

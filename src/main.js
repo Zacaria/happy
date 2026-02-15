@@ -286,9 +286,13 @@ async function playNarrationForSection(language, sectionId) {
   const tracks = getNarrationTracks(language);
   if (!tracks.length) return false;
 
-  let index = findNarrationTrackIndexBySection(language, sectionId);
-  if (index < 0) index = 0;
-  return playNarrationTrackByIndex(language, index);
+  if (sectionId) {
+    const index = findNarrationTrackIndexBySection(language, sectionId);
+    if (index < 0) return false;
+    return playNarrationTrackByIndex(language, index);
+  }
+
+  return playNarrationTrackByIndex(language, 0);
 }
 
 async function playNextNarrationTrack() {
@@ -307,6 +311,11 @@ async function playNextNarrationTrack() {
   const nextIndex = index + 1;
 
   if (nextIndex >= tracks.length) {
+    const closingSection = document.getElementById("closing");
+    if (closingSection) {
+      setActiveSection("closing");
+      closingSection.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
     state.narrationRequested = false;
     state.narrationEnabled = false;
     state.currentNarrationTrack = null;
@@ -564,7 +573,16 @@ function syncPhraseTrackToNarrationProgress() {
 
   track.started = true;
   const progress = Math.max(0, Math.min(audio.currentTime / meta.durationSec, 1));
-  const targetCount = Math.ceil(progress * track.items.length);
+  let targetCount = Math.ceil(progress * track.items.length);
+
+  // Keep the revealed name hidden until the very end of the reveal narration.
+  if (track.sectionId === "reveal") {
+    const nameIndex = track.items.findIndex((item) => item.classList.contains("name"));
+    if (nameIndex >= 0 && progress < 0.92) {
+      targetCount = Math.min(targetCount, nameIndex);
+    }
+  }
+
   revealTrackUpTo(track, targetCount);
 }
 
