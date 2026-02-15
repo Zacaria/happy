@@ -218,7 +218,7 @@ Section fade-in on scroll
 
 Soft floating floral elements
 
-Light ambient background music (optional toggle)
+Light ambient background narration (optional toggle)
 
 Elegant typography pairing (Arabic calligraphic + French serif)
 
@@ -262,6 +262,6 @@ If you need clarifications about typography, animation intensity, or aesthetic r
 
 Typography direction approved.
 
-Include optional ambient music toggle.
+Include optional ambient narration toggle.
 
 Deployment target: Vercel.

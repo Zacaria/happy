@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bayane | بَيَان</title>
+    <title>Une Naissance Bénie | Blessed Arrival</title>
     <meta
       name="description"
-      content="Annonce de naissance de Bayane (بَيَان) - une narration poétique en arabe et en français."
+      content="Annonce de naissance - une narration poétique en arabe et en français."
     />
-    <meta property="og:title" content="Bayane | بَيَان" />
+    <meta property="og:title" content="Une Naissance Bénie | Blessed Arrival" />
     <meta
       property="og:description"
-      content="Par la grâce de Dieu, nous avons accueilli notre fille Bayane."
+      content="Par la grâce de Dieu, nous avons accueilli notre fille."
     />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="/assets/og-image.svg" />
@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -33,11 +33,13 @@
 
     <header class="controls">
       <button id="lang-toggle" type="button" class="control-btn">FR</button>
-      <button id="music-toggle" type="button" class="control-btn">
-        Music Off
+      <button id="narration-toggle" type="button" class="control-btn">
+        Narration Off
       </button>
-      <button id="sync-toggle" type="button" class="control-btn">Sync Off</button>
     </header>
+    <button id="start-narration-cta" type="button" class="start-narration-cta" aria-hidden="true">
+      Tap to start narration
+    </button>
 
     <audio id="ambient-audio" loop preload="none">
       <source src="/assets/audio/ambient.mp3" type="audio/mpeg" />
@@ -47,12 +49,14 @@
       <section id="intro" class="story-section" data-section="intro">
         <div class="section-inner reveal">
           <p data-lang="ar">
+            بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ.<br />
             الحمد لله الذي بنعمته تتمّ الصالحات،<br />
             وبفضله تمتلئ القلوب رحمةً ونورًا.<br />
             رزقنا الله هديةً صغيرة،<br />
             جاءت تحمل معها السكينة والبِشرى.
           </p>
           <p data-lang="fr">
+            Au nom d’Allah, le Tout Miséricordieux, le Très Miséricordieux.<br />
             Louange à Dieu par qui les bienfaits s’accomplissent,<br />
             Par Sa grâce les cœurs se remplissent de lumière et de miséricorde.<br />
             Il nous a accordé un précieux cadeau,<br />
